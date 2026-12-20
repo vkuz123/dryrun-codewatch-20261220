@@ -1,8 +1,8 @@
 /** Delivery settings for order webhooks. */
-export const WEBHOOK_TIMEOUT_SECONDS = 10;
+export const WEBHOOK_TIMEOUT_SECONDS = 5;
 
-/** Only Admins may create webhook endpoints. */
-export const WEBHOOK_CREATOR_ROLE = "admin";
+/** Only Owners may create webhook endpoints. */
+export const WEBHOOK_CREATOR_ROLE = "owner";
 
 export function deliveryDeadline(sentAt: Date): Date {
   return new Date(sentAt.getTime() + WEBHOOK_TIMEOUT_SECONDS * 1000);
